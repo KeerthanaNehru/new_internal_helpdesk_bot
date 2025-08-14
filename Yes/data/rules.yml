@@ -1,0 +1,50 @@
+version: "3.1"
+
+rules:
+# Rule to activate helpdesk form for IT help
+- rule: Activate IT helpdesk form
+  steps:
+    - intent: ask_it_help
+    - action: helpdesk_form
+    - active_loop: helpdesk_form
+
+# Rule to activate helpdesk form for HR help
+- rule: Activate HR helpdesk form
+  steps:
+    - intent: ask_hr_help
+    - action: helpdesk_form
+    - active_loop: helpdesk_form
+
+# Rule to submit helpdesk form and clear slots
+- rule: Submit helpdesk form
+  condition:
+    - active_loop: helpdesk_form
+  steps:
+    - action: helpdesk_form
+    - active_loop: null
+    - action: action_submit_ticket
+    - action: action_clear_slots
+
+# Rule for viewing tickets
+- rule: View all tickets
+  steps:
+    - intent: view_tickets
+    - action: action_view_tickets
+
+# Rule for getting statistics
+- rule: Get ticket statistics
+  steps:
+    - intent: get_stats
+    - action: action_get_ticket_stats
+
+# Help rule
+- rule: Show help
+  steps:
+    - intent: ask_help
+    - action: utter_help
+
+# Goodbye rule
+- rule: Say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye

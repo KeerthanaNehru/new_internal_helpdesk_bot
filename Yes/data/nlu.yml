@@ -1,0 +1,143 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hey
+    - hello
+    - hi
+    - hello there
+    - good morning
+    - good evening
+    - moin
+    - hey there
+    - let's go
+    - hey dude
+    - goodmorning
+    - goodevening
+    - good afternoon
+
+- intent: goodbye
+  examples: |
+    - cu
+    - good by
+    - cee you later
+    - good night
+    - bye
+    - goodbye
+    - have a nice day
+    - see you around
+    - bye bye
+    - see you later
+
+- intent: ask_it_help
+  examples: |
+    - I need IT help
+    - I need technical support
+    - Can you help me with IT issues
+    - I have a computer problem
+    - I need IT assistance
+    - Help me with technical issues
+    - I have an IT problem
+    - Can someone from IT help me
+    - I need help from IT department
+    - Technical support needed
+    - I have a system issue
+    - My computer is having problems
+    - I need tech support
+    - IT support required
+    - Help with computer issues
+
+- intent: ask_hr_help
+  examples: |
+    - I need HR support
+    - I need help from HR
+    - HR assistance needed
+    - Can you help me with HR issues
+    - I have an HR query
+    - Help me with HR matters
+    - I need HR help
+    - HR support required
+    - Human resources help
+    - I need human resources support
+
+- intent: ask_help
+  examples: |
+    - help
+    - help me
+    - what can you do
+    - how can you help
+    - what are your capabilities
+    - show help
+    - I need help
+    - can you help
+    - what can I do here
+    - show me options
+    - what commands can I use
+
+- intent: submit_ticket
+  examples: |
+    - I want to submit a ticket
+    - Help me report an issue
+    - I want to create a ticket
+    - Can I submit a support request
+
+- intent: view_tickets
+  examples: |
+    - show all tickets
+    - view tickets
+    - list all tickets
+    - show me the tickets
+    - display tickets
+    - I want to see tickets
+    - show ticket list
+    - view all submitted tickets
+    - list tickets
+    - show existing tickets
+
+- intent: get_stats
+  examples: |
+    - show statistics
+    - show stats
+    - ticket statistics
+    - how many tickets
+    - show ticket count
+    - display statistics
+    - get stats
+    - ticket stats
+    - show numbers
+    - statistics please
+
+- intent: provide_name
+  examples: |
+    - My name is John
+    - I am Sarah
+    - John Smith
+    - Sarah Johnson
+    - It's Mike
+    - This is Lisa
+    - Call me David
+
+- intent: provide_issue
+  examples: |
+    - My laptop is not working
+    - I cannot access email
+    - Printer is not responding
+    - VPN connection failed
+    - Password reset needed
+    - Computer is frozen
+    - Monitor not working
+    - Network access problem
+    - Software error
+    - System crash
+
+- intent: provide_department
+  examples: |
+    - IT department
+    - HR department
+    - Finance department
+    - IT
+    - HR  
+    - Finance
+    - Information Technology
+    - Human Resources

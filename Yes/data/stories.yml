@@ -1,0 +1,47 @@
+version: "3.1"
+
+stories:
+- story: greet and request IT help
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_it_help
+    - action: helpdesk_form
+    - active_loop: helpdesk_form
+
+- story: greet and request HR help
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: ask_hr_help
+    - action: helpdesk_form
+    - active_loop: helpdesk_form
+
+- story: view tickets
+  steps:
+    - intent: view_tickets
+    - action: action_view_tickets
+
+- story: get statistics
+  steps:
+    - intent: get_stats
+    - action: action_get_ticket_stats
+
+- story: greet then view tickets
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: view_tickets
+    - action: action_view_tickets
+
+- story: greet then get stats
+  steps:
+    - intent: greet
+    - action: utter_greet
+    - intent: get_stats
+    - action: action_get_ticket_stats
+
+- story: say goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye

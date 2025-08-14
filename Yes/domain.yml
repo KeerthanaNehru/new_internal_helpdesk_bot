@@ -1,0 +1,80 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_it_help
+  - ask_hr_help
+  - submit_ticket
+  - provide_name
+  - provide_issue
+  - provide_department
+  - view_tickets
+  - get_stats
+  - ask_help
+
+entities:
+  - name
+  - issue
+  - department
+
+slots:
+  name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: helpdesk_form
+            requested_slot: name
+  issue:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: helpdesk_form
+            requested_slot: issue
+  department:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+        conditions:
+          - active_loop: helpdesk_form
+            requested_slot: department
+
+forms:
+  helpdesk_form:
+    required_slots:
+      - name
+      - issue
+      - department
+
+responses:
+  utter_greet:
+    - text: "Hello! 👋 How can I assist you today? I can help you submit tickets, view existing tickets, or show statistics."
+  
+  utter_goodbye:
+    - text: "Goodbye! Have a great day. 👋"
+  
+  utter_ask_name:
+    - text: "May I have your name?"
+  
+  utter_ask_issue:
+    - text: "Please describe the issue you are facing."
+  
+  utter_ask_department:
+    - text: "Which department is this issue related to? (e.g., IT, HR, Finance)"
+  
+  utter_ticket_submitted:
+    - text: "✅ Thanks {name}! Your ticket about '{issue}' has been submitted for the {department} department. We'll get back to you soon."
+  
+  utter_help:
+    - text: "I can help you with:\n• Submit IT ticket: 'I need IT help'\n• Submit HR ticket: 'I need HR support'\n• View all tickets: 'show tickets'\n• Get statistics: 'show stats'\n• Say goodbye: 'bye'"
+
+actions:
+  - action_submit_ticket
+  - action_view_tickets
+  - action_get_ticket_stats
+  - action_clear_slots

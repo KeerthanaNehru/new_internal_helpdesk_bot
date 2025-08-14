@@ -1,0 +1,13 @@
+{
+  "0": "ask_help",
+  "1": "ask_hr_help",
+  "2": "ask_it_help",
+  "3": "get_stats",
+  "4": "goodbye",
+  "5": "greet",
+  "6": "provide_department",
+  "7": "provide_issue",
+  "8": "provide_name",
+  "9": "submit_ticket",
+  "10": "view_tickets"
+}

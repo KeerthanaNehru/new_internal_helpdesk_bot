@@ -1,0 +1,12 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3BChdnB2fURSfkZpTUFsbCwCWUh3u": "utter_ask_department",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3BChdnB2fURSfkZpTUEvApNKSktSieJCGlNSCxKKSXKABBAyMBQAA6z0k": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taS2NhYA6dwbhQ==": "utter_greet",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpbhMiAUAQvc0lw==": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohvSg1taSWgBmlJSWpRfEQpeSZQMAVicXZ8Zkl8RmpOQW1tbEAjIpQ1w==": "helpdesk_form",
+    "eJydzksOgzAMBNCr5AA9Qa6CkBWVoUTNT45hE3F3TNNVFyB155Gfxh7a/jCtMDZyT/E5WdP6QMlFWPMNwVdBUrtWsBqfNIo1LwZkv+lYRcDU6X8NN1+4+iYvtCCUT9PJN1DIuajqFedygsI5c1R0ce2XXl0bDz9Lep8=": "utter_ticket_submitted",
+    "eJy1kEkOwjAMRa+SA3CCXAUhK7QfsNoMSpxuot4dl7BiQSQkdh6e3rd8bvvJtJSxkZuEY7Cm9YKC87Dm3axcBEHZWpCV4aCtWHPPgOwDRxVBpo7+Zhhc4cpCLPTAml6mA99Aa4xJqa44ljMUvMXsFfqS9on+N61/R3haIFTq1bMO5kHs5QnTyqhL": "action_listen"
+  }
+}

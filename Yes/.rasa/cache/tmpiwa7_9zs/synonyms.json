@@ -1,0 +1,17 @@
+{
+  "laptop": "laptop",
+  "email": "email",
+  "printer": "printer",
+  "vpn": "VPN",
+  "password": "password",
+  "hr portal": "HR portal",
+  "finance software": "finance software",
+  "it": "IT",
+  "computer": "computer",
+  "accounting system": "accounting system",
+  "files": "files",
+  "monitor": "monitor",
+  "sales dashboard": "sales dashboard",
+  "workstation": "workstation",
+  "department": "department"
+}
